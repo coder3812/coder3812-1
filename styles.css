@@ -1,0 +1,88 @@
+:root{
+  --bg:#020814;
+  --panel:#07102a;
+  --accent:#7fe7ff;
+  --muted:#9fb0c2;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial}
+body{
+  background: radial-gradient(ellipse at 20% 10%, #0b1530 0%, var(--bg) 40%), var(--bg);
+  color: #e6f7ff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+
+main{
+  width:100%;
+  max-width:920px;
+  text-align:center;
+}
+
+h1{
+  margin:0 0 12px 0;
+  font-size:28px;
+  letter-spacing:1px;
+  color:var(--accent);
+  text-shadow:0 2px 8px rgba(0,0,0,0.6);
+}
+
+#hud{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:8px;
+  color:var(--muted);
+  font-weight:600;
+}
+
+#game{
+  width:100%;
+  max-width:900px;
+  height:auto;
+  background: linear-gradient(#00112a 0%, rgba(0,0,0,0.2) 100%);
+  border-radius:12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.7), inset 0 1px 0 rgba(255,255,255,0.02);
+  display:block;
+  margin: 0 auto;
+}
+
+/* overlay for game over */
+#overlay{
+  position:relative;
+  margin-top:-600px; /* sits on top of canvas */
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  pointer-events:none;
+  height:600px;
+}
+#overlay.hidden{display:none}
+#message{
+  pointer-events:auto;
+  background:linear-gradient(180deg, rgba(7,16,42,0.9), rgba(4,8,22,0.8));
+  padding:18px 22px;
+  border-radius:12px;
+  box-shadow:0 8px 30px rgba(0,0,0,0.6);
+  color:var(--accent);
+}
+#message h2{margin:0 0 8px 0}
+#message p{margin:0 0 12px 0;color:var(--muted)}
+
+#restart{
+  background:transparent;
+  border:1px solid var(--accent);
+  color:var(--accent);
+  padding:8px 12px;
+  border-radius:8px;
+  cursor:pointer;
+}
+#restart:hover{background:rgba(127,231,255,0.06)}
+
+.controls, .deploy{
+  margin-top:12px;
+  color:var(--muted);
+  font-size:13px;
+}

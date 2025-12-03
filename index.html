@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Space Dodger</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <h1>Space Dodger</h1>
+
+    <div id="hud">
+      <div id="score">Score: 0</div>
+      <div id="best">Best: 0</div>
+    </div>
+
+    <canvas id="game" width="800" height="600" aria-label="Space Dodger game canvas"></canvas>
+
+    <div id="overlay" class="hidden">
+      <div id="message">
+        <h2 id="msg-title">Game Over</h2>
+        <p id="msg-text">Press Enter to play again</p>
+        <button id="restart">Restart</button>
+      </div>
+    </div>
+
+    <p class="controls">Controls: ← → or A D to move. ↑ or W to boost. Spacebar to pause.</p>
+    <p class="deploy">To publish: push to a GitHub repo and enable GitHub Pages from branch `main` (or `gh-pages`).</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
